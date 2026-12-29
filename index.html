@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Мир рядом — умный подбор путешествий с учётом ваших предпочтений">
+  <title>Мир рядом — открой своё путешествие</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Мир <span>рядом</span><small>ПУТЕШЕСТВИЯ С ИИ</small></a>
+    <nav><a href="#destinations">Направления</a><a href="#how">Как это работает</a></nav>
+    <a class="login-link" href="pages/login.html">Войти</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">ОТКРОЙ МИР. НАЙДИ СВОЁ ПУТЕШЕСТВИЕ.</p>
+        <h1>Мир ближе,<br>чем кажется</h1>
+        <p class="hero-copy">Расскажи, каким ты представляешь идеальный отдых, а наш умный подбор поможет найти направление под твои желания.</p>
+        <a class="button" href="#finder">Найти своё путешествие</a>
+      </div>
+    </section>
+    <section class="section finder" id="finder">
+      <div><p class="eyebrow">УМНЫЙ ПОДБОР</p><h2>Куда отправимся?</h2><p class="muted">Выбери бюджет и настроение поездки.</p></div>
+      <form id="finder-form" class="finder-form">
+        <label>Бюджет на человека, €<input id="budget" type="number" min="100" value="1200"></label>
+        <label>Что тебе ближе?
+          <select id="style"><option value="sea">Море и пляж</option><option value="city">Города и культура</option><option value="nature">Природа и горы</option></select>
+        </label>
+        <button class="button" type="submit">Подобрать туры</button>
+      </form>
+      <p id="recommendation" class="recommendation" aria-live="polite"></p>
+    </section>
+    <section class="section" id="destinations">
+      <p class="eyebrow">ПОПУЛЯРНЫЕ ИДЕИ</p><h2>Вдохновение для поездки</h2>
+      <div class="cards">
+        <article class="destination"><div class="photo photo-greece" role="img" aria-label="Греческое побережье"></div><div class="card-body"><h3>Греция</h3><p>Море, острова и неспешный отдых.</p><span>от 690 €</span></div></article>
+        <article class="destination"><div class="photo photo-italy" role="img" aria-label="Улицы Италии"></div><div class="card-body"><h3>Италия</h3><p>Архитектура, кухня и атмосфера.</p><span>от 820 €</span></div></article>
+        <article class="destination"><div class="photo photo-mountains" role="img" aria-label="Горный пейзаж"></div><div class="card-body"><h3>Альпы</h3><p>Горы, свежий воздух и маршруты.</p><span>от 540 €</span></div></article>
+      </div>
+    </section>
+    <section class="section how" id="how"><p class="eyebrow">ПРОСТО И УДОБНО</p><h2>Как это работает</h2><div class="steps"><div><b>01</b><h3>Расскажи о желаниях</h3><p>Выбери бюджет и интересы.</p></div><div><b>02</b><h3>Получи рекомендации</h3><p>Сервис сопоставит предпочтения с вариантами.</p></div><div><b>03</b><h3>Выбери поездку</h3><p>Сохрани понравившиеся идеи.</p></div></div></section>
+  </main>
+  <footer>© 2026 Мир рядом · Открой мир. Найди своё путешествие.</footer>
+</body></html>
